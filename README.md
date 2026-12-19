@@ -67,6 +67,8 @@ TCMD SELinux Fix 提供：
 
 ## 安装
 
+仓库根目录已附带编译好的成品包 **`tcmd_selinux_fix.zip`**，直接下载刷入即可，无需自行打包；[Releases](https://github.com/BeiMaoKeJi/TCMD-SELinux-Fix/releases) 提供同一份文件。
+
 | 管理器 | 操作方式 |
 |---|---|
 | KernelSU | 管理器 → 模块 → 从本地安装，选择 zip |
@@ -118,6 +120,7 @@ NormalPerm(NormalPerm { op: "allow", source: ["system_server"], target: ["vendor
 | `META-INF/com/google/android/updater-script` | 标记为 Magisk 模块格式 |
 | `README.md` | 本说明 |
 | `LICENSE` | GPL-3.0 许可证全文 |
+| `tcmd_selinux_fix.zip` | 编译好的成品包，可直接刷入 |
 
 ## 安全提示
 
