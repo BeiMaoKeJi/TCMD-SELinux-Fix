@@ -79,3 +79,11 @@ NormalPerm(NormalPerm { op: "allow", source: ["system_server"], target: ["vendor
 ## 免责
 
 修改 SELinux 策略属于系统级改动，请在了解风险的前提下使用。规则仅放行 `system_server` 对 `vendor_tcmd` 的 `unix_stream_socket connectto`，不涉及其他权限，作用面已尽量收窄。
+
+## 许可与署名
+
+Copyright (C) 2026 北猫
+
+本项目以 GNU General Public License v3.0 发布，完整条款见 [LICENSE](LICENSE)。
+
+任何二次分发、修改或衍生作品，必须保留原作者署名「北猫」及本仓库地址，并以相同许可（GPL-3.0）开源。
