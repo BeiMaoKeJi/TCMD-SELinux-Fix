@@ -1,0 +1,6 @@
+id=tcmd_selinux_fix
+name=TCMD SELinux Fix
+version=1.0
+versionCode=1
+author=北猫
+description=允许 system_server 连接 /dev/socket/tcmd，消除 ColorOS 上每秒一次的 avc denied
