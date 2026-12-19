@@ -1,5 +1,6 @@
-# 打包产物（Release 附件，不入库）
+# 打包产物：分发包入库供直接下载，其余 zip 忽略
 *.zip
+!tcmd_selinux_fix.zip
 
 # 系统与编辑器
 .DS_Store
