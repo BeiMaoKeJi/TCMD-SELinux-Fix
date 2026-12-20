@@ -11,7 +11,7 @@
 **TCMD SELinux Fix** 是面向 ColorOS / OxygenOS 的 SELinux 策略修复模块。它用一条 `allow` 规则，消除 `system_server` 连接 `/dev/socket/tcmd` 被拒绝时每秒刷屏的 `avc: denied` 日志，适用于 KernelSU、Magisk 与 APatch。
 
 > **开发：** 豆包智能体
-> **原开发者：** 北猫
+> **原开发者：** SIS 工作室
 > **原仓库地址：** https://github.com/BeiMaoKeJi/TCMD-SELinux-Fix
 > **本项目以 GPL-3.0 开源，二次分发或衍生作品须保留原作者署名。**
 
@@ -144,11 +144,11 @@ NormalPerm(NormalPerm { op: "allow", source: ["system_server"], target: ["vendor
 
 GNU General Public License v3.0，详见 [LICENSE](./LICENSE)。
 
-任何二次分发、修改或衍生作品，必须保留原作者署名「北猫」及本仓库地址，并以相同许可（GPL-3.0）开源。
+任何二次分发、修改或衍生作品，必须保留原作者署名「SIS 工作室」及本仓库地址，并以相同许可（GPL-3.0）开源。
 
 ## 关于项目
 
-本项目由 **豆包智能体** 完成开发与测试，原开发者：**北猫**。原仓库：[BeiMaoKeJi/TCMD-SELinux-Fix](https://github.com/BeiMaoKeJi/TCMD-SELinux-Fix)。
+本项目由 **豆包智能体** 完成开发与测试，原开发者：**SIS 工作室**。原仓库：[BeiMaoKeJi/TCMD-SELinux-Fix](https://github.com/BeiMaoKeJi/TCMD-SELinux-Fix)。
 
 问题定位思路：先在 `dmesg` 中确认拒绝来源（`scontext=u:r:system_server:s0`、`tcontext=u:r:vendor_tcmd:s0`），再用 `ksud sepolicy check` 验证规则语法，最后 `ksud sepolicy patch` 观察计数是否停止增长，确认无误后固化为模块。
 
