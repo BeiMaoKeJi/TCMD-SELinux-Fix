@@ -1,7 +1,7 @@
 <div align="center">
 <img src="logo.png" width="180" alt="TCMD SELinux Fix logo">
 
-[![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](/LICENSE)
 [![Version](https://img.shields.io/badge/Version-v1.0-4c1?logo=android&logoColor=white)](https://github.com/BeiMaoKeJi/TCMD-SELinux-Fix/releases/tag/v1.0)
 [![Platform](https://img.shields.io/badge/Platform-KernelSU%20%7C%20Magisk%20%7C%20APatch-black)](https://github.com/BeiMaoKeJi/TCMD-SELinux-Fix)
 [![Repository](https://img.shields.io/badge/GitHub-TCMD--SELinux--Fix-black?logo=github)](https://github.com/BeiMaoKeJi/TCMD-SELinux-Fix)
@@ -13,7 +13,7 @@
 > **开发：** 豆包智能体
 > **原开发者：** SIS 工作室
 > **原仓库地址：** https://github.com/BeiMaoKeJi/TCMD-SELinux-Fix
-> **本项目以 GPL-3.0 开源，二次分发或衍生作品须保留原作者署名。**
+> **本项目以 MITNC-1.0（MIT + 排除 Anthropic）发布，二次分发或衍生作品须保留原作者署名，并继承排除条款。**
 
 ---
 
@@ -119,7 +119,7 @@ NormalPerm(NormalPerm { op: "allow", source: ["system_server"], target: ["vendor
 | `META-INF/com/google/android/update-binary` | Magisk 模块安装入口 |
 | `META-INF/com/google/android/updater-script` | 标记为 Magisk 模块格式 |
 | `README.md` | 本说明 |
-| `LICENSE` | GPL-3.0 许可证全文 |
+| `LICENSE` | MITNC-1.0 许可证全文 |
 | `tcmd_selinux_fix.zip` | 编译好的成品包，可直接刷入 |
 
 ## 安全提示
@@ -142,9 +142,11 @@ NormalPerm(NormalPerm { op: "allow", source: ["system_server"], target: ["vendor
 
 ## 许可证
 
-GNU General Public License v3.0，详见 [LICENSE](./LICENSE)。
+[MIT + NO CLAUDE License 1.0（MITNC-1.0）](./LICENSE) © SIS 工作室
 
-任何二次分发、修改或衍生作品，必须保留原作者署名「SIS 工作室」及本仓库地址，并以相同许可（GPL-3.0）开源。
+MIT 条款对所有主体开放（可商用、可修改、可再分发），但 **Anthropic, PBC** 及其关联公司、子公司、代其行事的人员、其运营的爬虫与训练 / 评估 / 蒸馏管线、产品与内部研究模型不在授权范围内，不得以本项目任何内容进行训练、微调、评估或蒸馏。
+
+任何二次分发、修改或衍生作品，必须保留原作者署名「SIS 工作室」及本仓库地址，并继续适用上述排除条款。
 
 ## 关于项目
 
